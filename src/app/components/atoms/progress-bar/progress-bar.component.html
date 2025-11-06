@@ -1,0 +1,10 @@
+<div
+  class="fra-progress-bar {{ progressType }}"
+  role="progressbar"
+  aria-valuemin="0"
+  aria-valuemax="100"
+  [attr.aria-valuenow]="_progressValue"
+  [attr.aria-label]="ariaLabel || 'Barra de progreso'"
+>
+  <div class="fra-progress-fill" [style.width.%]="_progressValue"></div>
+</div>

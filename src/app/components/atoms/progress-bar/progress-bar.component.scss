@@ -1,0 +1,38 @@
+.fra-progress-bar {
+  position: relative;
+  width: 100%;
+  height: 8px;
+  background-color: var(--secondary-disabled, #c8cdd8);
+  overflow: hidden;
+  min-height: 8px;
+  display: block;
+  border-radius: 8px;
+
+  & .fra-progress-fill {
+    height: 100%;
+    background-color: var(--accent);
+    transition: width 0.5s ease;
+  }
+
+  &.warning {
+    background-color: var(--semantics-warning-light);
+
+    & .fra-progress-fill {
+      background-color: var(--semantics-warning);
+    }
+  }
+
+  &.success {
+    background-color: var(--semantics-success-light);
+    & .fra-progress-fill {
+      background-color: var(--semantics-success);
+    }
+  }
+
+  &.error {
+    background-color: var(--semantics-danger-light);
+    & .fra-progress-fill {
+      background-color: var(--semantics-danger);
+    }
+  }
+}

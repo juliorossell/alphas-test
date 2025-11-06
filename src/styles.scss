@@ -1,1 +1,75 @@
-/* You can add global styles to this file, and also import other style files */
+:root {
+  --primary: #666a73;
+  --primary-disabled: #bcc4d4;
+  --primary-hover: #34383f;
+  --secondary: #666a73;
+  --secondary-disabled: #bcc4d4;
+  --accent: #0349fe;
+  --accent-hover: #012d9d;
+  --accent-disabled: #7ba0fe;
+  --neutral-bg: #ecf1f8;
+  --neutral-black: #000000;
+  --neutral-white: #ffffff;
+  --semantics-danger: #d60000;
+  --semantics-warning: #ffc507;
+  --semantics-success: #007922;
+  --semantics-info: #0349fe;
+  --semantics-orange: #ff981f;
+  --semantics-pink: #fd96ff;
+  --semantics-danger-light: #ffd9d9;
+  --semantics-warning-light: #fff5d6;
+  --semantics-success-light: #d7fae1;
+  --semantics-info-light: #d3dffe;
+  --semantics-orange-light: #ffe4c4;
+  --semantics-pink-light: #fed9ff;
+  --neutral-white: #ffffff;
+  --black: #34383f;
+  --text-color-primary: #34383f;
+  --text-color-primary-disabled: #bcc4d4;
+  --system-grey: #666a73;
+  --system-grey-hover: #bcc4d4;
+}
+
+body {
+  background-color: #ecf1f8;
+}
+
+i {
+  display: inline-flex;
+}
+
+[class^="icon-"]:before {
+  margin: 0;
+}
+
+.main-container {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+
+.contenedor-example {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  width: 500px;
+}
+
+.fs-16 {
+  font-size: 16px;
+}
+
+.fs-24 {
+  font-size: 24px;
+}
+
+.icon-24px {
+  width: 24px;
+  height: 24px;
+}
+
+.icon-16px {
+  width: 16px;
+  height: 16px;
+}
